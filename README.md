@@ -17,7 +17,7 @@ Full Stack Developer | BCSIT Student | Linux Enthusiast 🇳🇵
 
 🌱 Currently learning Express.js, MongoDB and Database Management
 
-👨‍💻 All my projects: ujjwaldevkota.info.np
+👨‍💻 All my projects: https://ujjwaldevkota.info.np
 
 💬 Ask me about Full Stack Development
 
