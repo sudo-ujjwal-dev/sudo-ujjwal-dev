@@ -2,9 +2,14 @@
 
 Full Stack Developer | BCSIT Student | Linux Enthusiast 🇳🇵
 
-<p align="center">   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Building+things+with+code;Turning+ideas+into+projects;Debugging+is+part+of+the+journey;Always+learning+something+new" alt="Typing SVG"> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Building+things+with+code;Turning+ideas+into+projects;Debugging+is+part+of+the+journey;Always+learning+something+new" alt="Typing SVG">
+</p>
 
-<p align="center">   <img src="https://komarev.com/ghpvc/?username=sudo-ujjwal-dev&label=Profile%20Views&color=00E5FF&style=flat-square">   <img src="https://img.shields.io/github/followers/sudo-ujjwal-dev?label=Followers&style=flat-square&color=00E5FF"> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sudo-ujjwal-dev&label=Profile%20Views&color=00E5FF&style=flat-square">
+  <img src="https://img.shields.io/github/followers/sudo-ujjwal-dev?label=Followers&style=flat-square&color=00E5FF">
+</p>
 
 🧑‍💻 About Me
 
@@ -47,15 +52,9 @@ Full Stack Developer | BCSIT Student | Linux Enthusiast 🇳🇵
   <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,bootstrap,tailwind,c,python&theme=dark" />
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
-</p>
+<p align="center">   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" /> </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,aws&theme=dark" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg" width="48" height="48" alt="Fedora" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Qiskit-Logo.svg" width="85" height="48" alt="Qiskit" />
-</p>
+<p align="center">   <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,aws&theme=dark" />   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg" width="48" height="48" alt="Fedora" />   <img src="https://github.com/Qiskit/.github/raw/main/profile/qiskit-dark.png#gh-dark-mode-only" width="85" height="48" alt="Qiskit" /> </p>
 
 🏆 GitHub Trophies
 
