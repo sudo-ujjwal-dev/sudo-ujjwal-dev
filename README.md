@@ -23,7 +23,7 @@ Full Stack Developer | BCSIT Student | Linux Enthusiast 🇳🇵
 
 📫 Contact: lumlelyujjwal@gmail.com
 
-📄 My Resume
+📄 My Resume: https://ujjwaldevkota.info.np/Ujjwal-Devkota-Resume.pdf
 
 🐧 Fedora Linux enthusiast
 
