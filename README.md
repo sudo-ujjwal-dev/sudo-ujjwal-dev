@@ -48,11 +48,13 @@ Full Stack Developer | BCSIT Student | Linux Enthusiast 🇳🇵
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,aws,kotlin&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,aws&theme=dark" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg" width="48" height="48" alt="Fedora" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Qiskit-Logo.svg" width="85" height="48" alt="Qiskit" />
 </p>
 
 🏆 GitHub Trophies
