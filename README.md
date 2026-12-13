@@ -1,10 +1,10 @@
 
 
-<h1 align="center">Hi 👋, I'm Ujjwal Devkota\</h1>
-<h3 align="center">A Full Stack Developer from Nepal 🇳🇵\</h3>
+<h1 align="center">Hi 👋, I'm Ujjwal Devkota</h1>
+<h3 align="center">A Full Stack Developer from Nepal 🇳🇵</h3>
 
 <p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=sudo-ujjwal-dev&label=Profile%20views&color=00E5FF&style=flat](https://komarev.com/ghpvc/?username=sudo-ujjwal-dev\&label=Profile%20views\&color=00E5FF\&style=flat)" alt="sudo-ujjwal-dev" />
+&#x20; <img src="[https://komarev.com/ghpvc/?username=sudo-ujjwal-dev&label=Profile%20views&color=00E5FF&style=flat](https://komarev.com/ghpvc/?username=sudo-ujjwal-dev\&label=Profile%20views\&color=00E5FF\&style=flat)" alt="sudo-ujjwal-dev" />
 </p>
 
 <p align="center">
