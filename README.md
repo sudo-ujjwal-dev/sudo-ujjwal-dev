@@ -65,9 +65,10 @@ Full Stack Developer | BCSIT Student | Linux Enthusiast 🇳🇵
 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://gitshine.com/stats/sudo-ujjwal-dev">
-    <img src="https://gitshine.com/card/sudo-ujjwal-dev?theme=night" alt="GitHub Statistics">
-  </a>
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudo-ujjwal-dev&layout=donut&langs_count=6&bg_color=0D1020&title_color=00E5FF&text_color=C9D1D9&border_color=493078"
+    alt="Most Used Languages"
+  />
 </p>
 
 🐍 Contribution Snake
