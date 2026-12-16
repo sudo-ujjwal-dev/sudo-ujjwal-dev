@@ -34,9 +34,6 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=sudo-ujjwal-dev&theme=github-dark&mode=dark" alt="Mr.Ujjwal devkota's GitHub Trophies" />
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=sudo-ujjwal-dev&theme=github-dark&mode=dark" alt="sudo-ujjwal-dev's Activity Graph" />
-</p>
 
 
 
