@@ -1,80 +1,44 @@
-Hey, I'm Ujjwal Devkota 👋
+👋 Hey, I'm Ujjwal Devkota
 
 <h1 align="center">
   Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px">, I'm Ujjwal Devkota
 </h1>
 
 <h3 align="center">
-  BCSIT Student | Aspiring Full-Stack Developer | Linux Enthusiast
+  Aspiring Full-Stack Developer | BCSIT Student | Linux Enthusiast
 </h3>
 
 <p align="center">
   <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Developer Banner" width="100%" />
 </p>
 
-💫 About Me
+🌟 About Me
 
-const ujjwal = {
-    name: "Ujjwal Devkota",
-    role: "Aspiring Full-Stack Developer",
-    education: "BCSIT Student",
-    location: "Pokhara, Nepal",
+I'm Ujjwal Devkota, a BCSIT student and aspiring Full-Stack Developer from Pokhara, Nepal.
 
-    currentlyLearning: [
-        "JavaScript",
-        "Node.js & Express.js",
-        "MongoDB",
-        "Database Management"
-    ],
+💻 Interested in building modern web applications and solving real-world problems.
 
-    technologies: {
-        languages: ["JavaScript", "Python", "C"],
-        frontend: ["HTML", "CSS", "React"],
-        backend: ["Node.js", "Express.js"],
-        databases: ["MySQL", "MongoDB"],
-        tools: ["Git", "GitHub", "VS Code", "Postman"],
-        environment: ["Fedora Linux"]
-    },
-
-    interests: [
-        "Full-Stack Development",
-        "Open Source",
-        "Linux & Customization",
-        "Quantum Computing"
-    ],
-
-    currentlyExploring: "Building things that actually work."
-};
-
-💻 Passionate about building practical web applications and real-world projects.
-
-🌐 Developing my skills in full-stack web development.
+🌱 Currently learning JavaScript, Node.js, Express.js, MongoDB and database management.
 
 🐧 Daily-driving Fedora Linux and exploring the Linux ecosystem.
 
-⚛️ Exploring quantum computing with IBM Qiskit.
+⚛️ Exploring Quantum Computing with IBM Qiskit.
 
-🚀 Always experimenting, learning, breaking things, and figuring out how to fix them.
+🔭 Interested in Full-Stack Development, Open Source and emerging technologies.
 
-🚀 Featured Projects
+🚀 Learning by building projects, experimenting and continuously improving my skills.
 
-⚡ Powerline Engineering
+Currently focused on: Becoming a better developer, one project at a time.
 
-A professional website built for an electrical engineering company.
+⚛️ Quantum Computing
 
-Responsive web design
+Currently exploring quantum computing and experimenting with IBM Qiskit.
 
-Services, projects, products and gallery sections
+<p align="center">
+  <img src="https://cdn.simpleicons.org/qiskit/6929C4" alt="Qiskit" width="48" height="48" />
+</p>
 
-Contact and location integration
-
-🔗 Live Website · Source Code
-
-⚛️ Quantum Noise Detection
-
-Exploring quantum computing and quantum circuit noise detection using IBM Qiskit.
-
-🔗 View Repository
+🔗 Quantum Noise Detection – GitHub Repository
 
 📊 GitHub Stats & Activity
 
@@ -93,50 +57,52 @@ Exploring quantum computing and quantum circuit noise detection using IBM Qiskit
 
 🛠️ Languages & Technologies
 
-Programming Languages
+💻 Programming Languages
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,python,c" />
 </p>
 
-Frontend Development
+🎨 Frontend Development
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,react,vite" />
 </p>
 
-Backend Development & Databases
+⚙️ Backend Development
+
+<p align="center">   <img src="https://skillicons.dev/icons?i=nodejs,express" /> </p>
+
+🗄️ Databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 </p>
 
-Development Tools & Environment
+🐧 Tools & Development Environment
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,fedora,vscode,git,github,postman" />
+  <img src="https://skillicons.dev/icons?i=fedora,linux,vscode,git,github,postman" />
 </p>
 
-Exploring
+🔗 Connect With Me
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=qiskit" />
+  <a href="https://ujjwaldevkota.info.np" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/sudo-ujjwal-dev" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
-
-📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github.com/sudo-ujjwal-dev/sudo-ujjwal-dev/blob/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
-
-🌐 Connect With Me
 
 <p align="center">
   <a href="https://ujjwaldevkota.info.np">
-    <img src="https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" />
+    🔗 Visit My Portfolio
   </a>
+  &nbsp; • &nbsp;
   <a href="https://github.com/sudo-ujjwal-dev">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    💻 Explore My Repositories
   </a>
 </p>
 
@@ -145,5 +111,9 @@ Exploring
 </p>
 
 <p align="center">
-  <sub>Made with curiosity and a little bit of ☕</sub>
+  <img src="https://komarev.com/ghpvc/?username=sudo-ujjwal-dev&style=flat-square&color=00E5FF" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <sub>Designed with curiosity and a little bit of ☕</sub>
 </p>
