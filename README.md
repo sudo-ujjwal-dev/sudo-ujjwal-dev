@@ -1,82 +1,116 @@
-👋 Hi, I'm Ujjwal Devkota
 
-Full Stack Developer | BCSIT Student | Linux Enthusiast 🇳🇵
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Building+things+with+code;Turning+ideas+into+projects;Debugging+is+part+of+the+journey;Always+learning+something+new" alt="Typing SVG">
-</p>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · sudo-ujjwal-dev</sub></p>
+<h1>Mr.Ujjwal devkota</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>A student and full-stack developer who loves crafting fast, elegant web experiences.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Building at UD</sub></p>
+<p><a href="https://github.com/sudo-ujjwal-dev">GitHub</a> &nbsp;·&nbsp; <a href="https://ujjwaldevkota.info.np">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/304465181?u=08500a994f77efa80a5915ce05f5b3951375a00b&amp;v=4" width="180" alt="Mr.Ujjwal devkota GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sudo-ujjwal-dev&label=Profile%20Views&color=00E5FF&style=flat-square">
-  <img src="https://img.shields.io/github/followers/sudo-ujjwal-dev?label=Followers&style=flat-square&color=00E5FF">
-</p>
+<h2>What teams can evaluate quickly</h2>
 
-🧑‍💻 About Me
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · JavaScript · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 10 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>93 contributions · 36 active days</p></td>
+</tr>
+</table>
 
-🔭 Currently working on Powerline Engineering
+<p><sub>A student and full-stack developer who loves crafting fast, elegant web experiences.</sub></p>
 
-🌱 Currently learning Express.js, MongoDB and Database Management
+<h2>Proof at a glance</h2>
 
-👨‍💻 All my projects: https://ujjwaldevkota.info.np
-
-💬 Ask me about Full Stack Development
-
-📫 Contact: lumlelyujjwal@gmail.com
-
-📄 My Resume: https://ujjwaldevkota.info.np/Ujjwal-Devkota-Resume.pdf
-
-🐧 Fedora Linux enthusiast
-
-⚡ Fun fact: I spend 10 minutes writing code and 2 hours understanding why it doesn't work.
-
-🌐 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/ujjwal-devkota-607496374">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://fb.com/ujjwal.devkota.1804">
-    <img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white">
-  </a>
-  <a href="https://instagram.com/ujjwaldevkota01">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-  </a>
-  <a href="mailto:lumlelyujjwal@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-</p>
-
-⚙️ Languages and Tools
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>11</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>10</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>93</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,bootstrap,tailwind,c,python&theme=dark" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sudo-ujjwal-dev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F304465181%3Fu%3D08500a994f77efa80a5915ce05f5b3951375a00b%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=sudo-ujjwal-dev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F304465181%3Fu%3D08500a994f77efa80a5915ce05f5b3951375a00b%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Mr.Ujjwal devkota GitHub proof metrics" />
+</picture>
 </p>
 
-<p align="center">   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" /> </p>
+<h2>Selected work</h2>
 
-<p align="center">   <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,aws&theme=dark" />   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg" width="48" height="48" alt="Fedora" />   <img src="https://github.com/Qiskit/.github/raw/main/profile/qiskit-dark.png#gh-dark-mode-only" width="85" height="48" alt="Qiskit" /> </p>
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=sudo-ujjwal-dev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F304465181%3Fu%3D08500a994f77efa80a5915ce05f5b3951375a00b%26v%3D4&repos=sudo-ujjwal-dev%2Fquantum-noise-detection%2Csudo-ujjwal-dev%2Fface-detection-opencv%2Csudo-ujjwal-dev%2Fquantum-random-number-generator%2Csudo-ujjwal-dev%2FUjjwal-devkota-protfolio&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=sudo-ujjwal-dev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F304465181%3Fu%3D08500a994f77efa80a5915ce05f5b3951375a00b%26v%3D4&repos=sudo-ujjwal-dev%2Fquantum-noise-detection%2Csudo-ujjwal-dev%2Fface-detection-opencv%2Csudo-ujjwal-dev%2Fquantum-random-number-generator%2Csudo-ujjwal-dev%2FUjjwal-devkota-protfolio&v=recruiter-projects-1&mode=dark" width="100%" alt="Mr.Ujjwal devkota selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/sudo-ujjwal-dev/quantum-noise-detection">quantum-noise-detection</a></h3>
+<p>Quantum circuit noise simulation and analysis using Qiskit &amp; Matplotlib</p>
+<p><sub>Jupyter Notebook · ⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/sudo-ujjwal-dev/quantum-noise-detection">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-🏆 GitHub Trophies
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/sudo-ujjwal-dev/face-detection-opencv">face-detection-opencv</a></h3><p>My first OpenCV project - Real-time face detection using Python.</p><p><sub>Python · ⭐ 3</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/sudo-ujjwal-dev/quantum-random-number-generator">quantum-random-number-generator</a></h3><p>Quantum circuit noise simulation and analysis using Qiskit &amp; Matplotlib</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/sudo-ujjwal-dev/Ujjwal-devkota-protfolio">Ujjwal-devkota-protfolio</a></h3><p>My personal developer portfolio featuring projects, technical skills, education, and contact information. Built with React, TypeScript, Vite, and Tail</p><p><sub>TypeScript · ⭐ 2</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img src="https://gitshine.com/trophy?username=sudo-ujjwal-dev&theme=darkhub&no-frame=true&column=7" alt="GitHub Trophies">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=sudo-ujjwal-dev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F304465181%3Fu%3D08500a994f77efa80a5915ce05f5b3951375a00b%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=sudo-ujjwal-dev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F304465181%3Fu%3D08500a994f77efa80a5915ce05f5b3951375a00b%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Mr.Ujjwal devkota technology stack" />
+</picture>
 </p>
 
-📊 GitHub Statistics
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>72% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>14% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>6% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>5% of public code</sub></td>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>4% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudo-ujjwal-dev&layout=donut&langs_count=6&bg_color=0D1020&title_color=00E5FF&text_color=C9D1D9&border_color=493078"
-    alt="Most Used Languages"
-  />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sudo-ujjwal-dev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F304465181%3Fu%3D08500a994f77efa80a5915ce05f5b3951375a00b%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sudo-ujjwal-dev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F304465181%3Fu%3D08500a994f77efa80a5915ce05f5b3951375a00b%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Mr.Ujjwal devkota contribution activity" />
+</picture>
 </p>
 
-🐍 Contribution Snake
+<hr />
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sudo-ujjwal-dev/sudo-ujjwal-dev/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake">
-</p>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/sudo-ujjwal-dev">GitHub</a><br /><a href="https://ujjwaldevkota.info.np">Website</a></td>
+</tr>
+</table>
 
-<h3 align="center">💻 Keep Building. Keep Learning. Keep Debugging.</h3>
-
-<p align="center">Thanks for visiting my profile! 🚀</p>
+<p align="center"><sub>Mr.Ujjwal devkota · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
