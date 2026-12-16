@@ -44,13 +44,7 @@
 
 💻 Programming Languages
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="48" height="48" />
-</p>
+<p align="center">   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" />   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />   <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled" alt="C" width="48" height="48" />   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="48" height="48" /> </p>
 
 🎨 Frontend Development
 
@@ -65,39 +59,15 @@
 
 🗄️ Database
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" />
-</p>
+<p align="center">   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" />   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" /> </p>
 
 ☁️ Cloud & Deployment
 
-<p align="center">
-  <img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="AWS" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/googlecloud/4285F4" alt="Google Cloud" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/aiven/FF4F00" alt="Aiven" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/tidb/EF5B3F" alt="TiDB" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/vercel/FFFFFF" alt="Vercel" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/cloudflare/F38020" alt="Cloudflare" width="48" height="48" />
-</p>
+<p align="center">   <img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="AWS" width="48" height="48" />   <img src="https://cdn.simpleicons.org/googlecloud/4285F4" alt="Google Cloud" width="48" height="48" />   <img src="https://imgs.search.brave.com/kuzb4jtTCL0rpoKxXITDDXbXSQoEL-SgoAokNByWw_k/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9jZG4u/YnJhbmRmZXRjaC5p/by9pZDhCSkVia3FD/L3RoZW1lL2Rhcmsv/c3ltYm9sLnN2Zz9j/PTFieGlkNjRNdXA3/YWN6ZXdTQVlNWCZ0/PTE2NjgwMTM0NzQwOTQ" alt="Aiven" width="48" height="48" />   <img src="https://cdn.simpleicons.org/tidb/EF5B3F" alt="TiDB Cloud" width="48" height="48" />   <img src="https://cdn.simpleicons.org/vercel/FFFFFF" alt="Vercel" width="48" height="48" />   <img src="https://cdn.simpleicons.org/cloudflare/F38020" alt="Cloudflare" width="48" height="48" /> </p>
 
 🔧 Tools & Development Environment
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fedora/fedora-original.svg" alt="Fedora Linux" width="48" height="48" />
-</p>
-
-⚛️ Quantum Computing
-
-<p align="center">
-  <img src="https://cdn.simpleicons.org/qiskit/6929C4" alt="IBM Qiskit" width="48" height="48" />
-</p>
+<p align="center">   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" />   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="48" height="48" />   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" />   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="48" height="48" />   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" width="48" height="48" />   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fedora/fedora-original.svg" alt="Fedora Linux" width="48" height="48" />   <img src="https://cdn.simpleicons.org/qiskit/6929C4" alt="IBM Qiskit" width="48" height="48" /> </p>
 ## 🔗 Connect with Me
 <p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
